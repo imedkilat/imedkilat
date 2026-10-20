@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Ed Rowell Kilat
 
-<!--
-**imedkilat/imedkilat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build software and automations that solve real operational problems, from reporting workflows to customer and order management.
 
-Here are some ideas to get you started:
+## Selected work
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [Smart CRM](https://github.com/imedkilat/smart-crm-portal-showcase): AI assisted lead classification and follow up automation.
+- [AquaSpin](https://github.com/imedkilat/aquaspin-laundry-station-showcase): Laundry operations app for orders, customer tracking, and monthly subscriptions.
+
+## Tools I work with
+
+Node.js · TypeScript · React · n8n · Playwright · Supabase · PostgreSQL
+
+[Portfolio](https://www.imedkilat.com/) · [LinkedIn](https://linkedin.com/in/edrowellkilat/)
