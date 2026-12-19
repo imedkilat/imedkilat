@@ -1,6 +1,6 @@
 # Hi, I'm Ed Rowell Kilat
 
-Automation & Integrations Engineer. I build and maintain n8n workflows and API integrations that connect CRMs, databases, and operational tools, and I fix them fast when they break.
+AI Automation & Integrations Engineer. I build and maintain n8n workflows and API integrations that connect CRMs, databases, and operational tools, and I fix them fast when they break.
 
 **Open to full-time remote roles** (US and Australian time zones).
 
